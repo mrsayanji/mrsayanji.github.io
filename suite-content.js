@@ -31,10 +31,10 @@ window.SUITE = {
   },
 
   // ---------------------------------------------------------- INPUTS
-  inputsTitle: "Pulled from internal platforms",
+  inputsTitle: "Four standard inputs",
   inputs: [
     { name: "Historical paths",    text: "Observed history for every variable" },
-    { name: "Core projections",    text: "Approved projections of the core scenario variables" },
+    { name: "Core projections",    text: "Projections of the core scenario variables" },
     { name: "Model specification", text: "How each variable is estimated or derived" },
     { name: "Adjustment file",     text: "Which variables were adjusted, and their adjusted paths" },
   ],
