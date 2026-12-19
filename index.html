@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sayan Samanta: quantitative analyst in model risk. Macroeconomic stress scenarios, model monitoring and review and challenge.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrsayanji.github.io/">
+<meta property="og:title" content="Sayan Samanta: Quant and Model Risk">
+<meta property="og:description" content="Challenging the macroeconomic scenarios banks use for stress testing and capital planning.">
+<meta property="og:image" content="https://mrsayanji.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mrsayanji.github.io/preview.png">
+  <title>Sayan Samanta</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#152B47',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#F6F6F4',
+        'on-secondary': '#111111',
+        'surface': '#FFFFFF',
+        'surface-dim': '#F6F6F4',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAFAF8',
+        'surface-container': '#F1F1EE',
+        'surface-container-high': '#E8E8E4',
+        'on-surface': '#111111',
+        'on-surface-variant': '#5F5F5F',
+        'outline': '#8A8A8A',
+        'outline-variant': '#E2E2E2',
+        'accent': '#1E3A5F',
+        'brass': '#A67C38',
+        'brass-ink': '#8C6529',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'headline': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'title': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'body': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'label': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'mono': ['"Source Serif 4"', 'Georgia', 'serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0', fontWeight: '400' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    /* hero photo: subtle fade-in, once */
+    @keyframes heroShape { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes heroPerson { from { opacity: 0; transform: translate(-61%, 12px); } to { opacity: 1; transform: translate(-61%, 0); } }
+    .hero-shape { animation: heroShape .6s ease-out both; }
+    .hero-person { transform: translate(-61%, 0); animation: heroPerson .7s ease-out .1s both; transition: transform .4s ease; }
+    .hero-wrap:hover .hero-person { transform: translate(-61%, -3px); }
+    @media (prefers-reduced-motion: reduce) { .hero-shape, .hero-person { animation: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <!--
+    DESIGN FILE: you don't need to edit this file.
+    All text, links, projects and videos live in content.js.
+  -->
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#" id="site-name" class="font-headline text-[26px] leading-[32px] md:text-headline-md whitespace-nowrap text-on-surface rounded"></a>
+        <nav id="nav" aria-label="Primary navigation" class="hidden md:flex flex-wrap items-center gap-gutter-lg"></nav>
+        <button id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" class="md:hidden -mr-gutter-sm p-gutter-sm rounded text-on-surface">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path id="menu-icon" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+      <nav id="mnav" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline-variant bg-surface">
+        <div id="mnav-links" class="px-gutter-lg pb-gutter-sm flex flex-col"></div>
+      </nav>
+    </header>
+    <main id="main" class="flex-1 max-w-6xl w-full mx-auto px-gutter-lg md:px-page-margin flex flex-col"></main>
+    <footer class="border-t border-outline-variant bg-surface">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span id="footer-left" class="font-mono text-label-sm text-on-surface-variant"></span>
+        <span id="footer-right" class="font-body text-label-sm text-on-surface-variant"></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="content.js"></script>
+  <script>
+  (function () {
+    var S = window.SITE;
+    if (!S) {
+      document.getElementById('main').innerHTML =
+        '<p class="py-section font-mono text-label-lg">content.js has an error (often a missing comma or quote). Undo your last change and save again.</p>';
+      return;
+    }
+
+    // ---------- helpers ----------
+    function esc(t) {
+      return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    function visible(list) { return (list || []).filter(function (x) { return x && x.show !== false; }); }
+    function yt(id) { return 'https://www.youtube.com/watch?v=' + encodeURIComponent(id); }
+    function thumb(id, alt) {
+      var b = 'https://i.ytimg.com/vi/' + encodeURIComponent(id) + '/';
+      return '<img src="' + b + 'maxresdefault.jpg" onerror="this.onerror=null;this.src=\'' + b + 'hqdefault.jpg\'" loading="lazy" alt="' + esc(alt) +
+        '" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-state-change ease-state-change">';
+    }
+    var CARD = 'border-t border-outline-variant';
+    var TAG = 'px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant font-mono text-label-sm text-on-surface';
+    var BTN1 = 'inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded bg-primary text-on-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change';
+    var BTN2 = 'inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded bg-surface text-accent border border-accent font-body text-label-lg hover:bg-accent/5 transition-colors duration-state-change';
+    var LINK = 'font-mono text-mono-md text-accent hover:underline decoration-accent';
+    function cols(n) { return n >= 3 ? 'md:grid-cols-3' : (n === 2 ? 'md:grid-cols-2' : 'md:grid-cols-1'); }
+
+    var sections = [];   // {id, title, html(numLabel)}
+    function addSection(id, title, build, opts) { sections.push({ id: id, title: title, build: build, opts: opts || {} }); }
+    function label(num, word) {
+      return '';
+    }
+    function header(num, word, intro) {
+      var h = '<div class="flex flex-col gap-gutter-xs">' +
+        '<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">' + esc(word) + '</h2></div>';
+      if (!intro) return h;
+      return '<div class="flex flex-col gap-gutter-sm">' + h +
+        '<p class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">' + esc(intro) + '</p></div>';
+    }
+
+    // ---------- HERO + CREDENTIALS (not numbered) ----------
+    var H = S.hero || {};
+    var eyebrow = H.eyebrow ? '<span class="font-mono text-label-sm text-on-surface-variant">' +
+      String(H.eyebrow).split(' · ').map(function (p) { return '<span class="whitespace-nowrap">' + esc(p) + '</span>'; }).join(' · ') + '</span>' : '';
+    var HBTN1 = BTN1.replace('py-gutter-sm', 'py-3 sm:py-gutter-sm'), HBTN2 = BTN2.replace('py-gutter-sm', 'py-3 sm:py-gutter-sm');
+    var hasTwo = H.primaryButton && H.secondaryButton && H.secondaryLink;
+    var hero = '<section aria-label="Introduction" class="pt-gutter-xl pb-12 lg:pt-section ' + (H.portrait ? 'lg:pb-0 lg:items-end' : 'lg:pb-section lg:items-center') + ' border-b-[3px] border-accent grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">' +
+      '<div class="' + (H.portrait ? 'lg:col-span-7 lg:self-center lg:pb-section' : 'lg:col-span-10') + ' flex flex-col gap-gutter-lg">' +
+      (H.portrait ? '<div class="flex items-center gap-gutter-md">' +
+        '<div class="hero-wrap lg:hidden shrink-0 w-[150px] border-b border-outline-variant relative overflow-hidden" style="height:170px"><div class="hero-shape absolute bottom-0 left-[8%] right-[8%] h-[72%] bg-[#E9E2D3] rounded-t-full"></div><img class="hero-person absolute bottom-0 left-1/2 h-full w-auto max-w-none" src="' + esc(H.portrait) + '" alt="' + esc(S.name) + '"></div>' +
+        eyebrow + '</div>' : eyebrow) +
+      '<h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">' + esc(H.headline) + '</h1>' +
+      (H.subline ? '<p class="font-body text-body-md sm:text-body-lg text-on-surface-variant max-w-prose text-pretty">' + esc(H.subline) + '</p>' : '') +
+      '<div class="grid ' + (hasTwo ? 'grid-cols-2' : 'grid-cols-1') + ' gap-gutter-sm sm:flex sm:flex-wrap sm:items-center sm:gap-gutter-md pt-gutter-sm">' +
+      (H.primaryButton ? '<a href="#main-start" id="hero-primary" class="' + HBTN1 + '">' + esc(H.primaryButton) + '</a>' : '') +
+      (H.secondaryButton && H.secondaryLink ? '<a href="' + esc(H.secondaryLink) + '"' + (/^#/.test(H.secondaryLink) ? '' : ' target="_blank" rel="noopener"') + ' class="' + HBTN2 + '">' + esc(H.secondaryButton) + '</a>' : '') +
+      '</div></div>' +
+      (H.portrait ? '<div class="hidden lg:block lg:col-span-5">' + '<div class="hero-wrap w-full relative overflow-hidden" style="height:600px"><div class="hero-shape absolute bottom-0 left-[8%] right-[8%] h-[72%] bg-[#E9E2D3] rounded-t-full"></div><img class="hero-person absolute bottom-0 left-1/2 h-full w-auto max-w-none" src="' + esc(H.portrait) + '" alt="' + esc(S.name) + '"></div>' + '</div>' : '') +
+      '</section>';
+
+    var creds = visible(S.credentials);
+    var credHtml = creds.length ? '<section aria-label="Credentials" class="py-gutter-xl border-b border-outline-variant"><div class="grid grid-cols-1 sm:grid-cols-2 ' + ['', 'lg:grid-cols-1', 'lg:grid-cols-2', 'lg:grid-cols-3', 'lg:grid-cols-4'][Math.min(creds.length, 4)] + ' gap-gutter-lg">' +
+      creds.map(function (c) {
+        return '<div class="' + CARD + ' pt-gutter-lg flex flex-col gap-gutter-xs"><span class="font-mono text-label-sm text-on-surface">' + esc(c.label) +
+          '</span><span class="font-mono text-mono-md text-on-surface-variant">' + esc(c.text) + '</span></div>';
+      }).join('') + '</div></section>' : '';
+
+    // ---------- WORK ----------
+    var W = S.work || {};
+    var roles = visible(W.roles);
+    var edu = W.education || {};
+    var eduCard = edu.style === 'card' && edu.title;
+    if (roles.length || eduCard) addSection('work', 'Work', function (n) {
+      var cards = roles.map(function (r) {
+        var stats = (r.stats || []).length ? '<div class="pt-gutter-md border-t border-outline-variant grid grid-cols-2 gap-gutter-md">' +
+          r.stats.map(function (st) {
+            return '<div class="flex flex-col gap-gutter-xs"><span class="font-mono text-headline-md text-brass tabular-nums">' + esc(st.value) +
+              '</span><span class="font-mono text-label-sm text-on-surface-variant">' + esc(st.label) + '</span></div>';
+          }).join('') + '</div>' : '';
+        return '<article class="h-full ' + CARD + ' pt-gutter-lg flex flex-col justify-between gap-gutter-lg"><div class="flex flex-col gap-gutter-sm">' +
+          (r.dates ? '<span class="font-mono text-label-sm text-on-surface-variant tabular-nums">' + esc(r.dates) + '</span>' : '') +
+          '<h3 class="font-title text-title-lg text-on-surface text-balance">' + esc(r.title) + (r.org ? ', ' + esc(r.org) : '') + '</h3>' +
+          '<p class="font-body text-body-md text-on-surface-variant text-pretty">' + esc(r.text) + '</p></div>' + stats + '</article>';
+      });
+      if (eduCard) cards.push('<article class="h-full ' + CARD + ' pt-gutter-lg flex flex-col gap-gutter-sm">' +
+        (edu.dates ? '<span class="font-mono text-label-sm text-on-surface-variant tabular-nums">' + esc(edu.dates) + '</span>' : '') +
+        '<h3 class="font-title text-title-lg text-on-surface text-balance">' + esc(edu.title) + '</h3>' +
+        '<p class="font-body text-body-md text-on-surface-variant text-pretty">' + esc(edu.text) + '</p></article>');
+      var eduLine = edu.style === 'line' && edu.line ? '<p class="font-mono text-label-sm text-on-surface-variant">' + esc(edu.line) + '</p>' : '';
+      var tl = (W.timeline || []);
+      var tlHtml = tl.length ? '<div class="-mt-gutter-sm flex flex-col sm:flex-row sm:items-center gap-gutter-sm sm:gap-gutter-md">' +
+        tl.map(function (t, i) {
+          return '<div class="flex items-center gap-gutter-sm shrink-0"><span class="w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true"></span>' +
+            '<span class="font-mono text-label-sm text-on-surface tabular-nums whitespace-nowrap">' + esc(t.label) + ' <span class="text-on-surface-variant">' + esc(t.year) + '</span></span></div>' +
+            (i < tl.length - 1 ? '<div class="hidden sm:flex flex-1 items-center" aria-hidden="true"><span class="flex-1 h-px bg-outline-variant"></span><span class="font-mono text-label-sm text-accent leading-none -ml-px">→</span></div>' : '');
+        }).join('') + '</div>' : '';
+      return header(n, 'Work', W.intro) + '<div class="grid grid-cols-1 ' + cols(cards.length) + ' gap-gutter-lg items-stretch">' + cards.join('') + '</div>' + eduLine + tlHtml;
+    });
+
+    // ---------- TOOLKIT ----------
+    var tk = visible(S.toolkit);
+    if (tk.length) addSection('toolkit', 'Toolkit', function (n) {
+      return header(n, 'Toolkit') + '<div class="grid grid-cols-1 ' + cols(tk.length) + ' gap-gutter-lg items-stretch">' +
+        tk.map(function (g) {
+          return '<div class="' + CARD + ' pt-gutter-lg flex flex-col gap-gutter-md"><span class="font-title text-title-md text-on-surface">' + esc(g.group) +
+            '</span><p class="font-body text-body-md text-on-surface-variant">' + (g.tags || []).map(esc).join(', ') + '</p></div>';
+        }).join('') + '</div>';
+    });
+
+    // ---------- VIDEOS ----------
+    var V = S.videos || {};
+    var feat = V.featured && V.featured.show !== false && V.featured.id ? V.featured : null;
+    var latest = visible(V.latest);
+    if (V.style === 'compact' && V.channelUrl) addSection('videos', 'Videos', function () {
+      return '<div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">' +
+        '<div class="flex flex-col gap-gutter-xs max-w-prose"><span class="font-title text-title-md text-on-surface">On the side</span>' +
+        '<p class="font-body text-body-md text-on-surface-variant text-pretty"><span class="text-on-surface font-medium">' + esc(V.name || 'YouTube') + '.</span> ' + esc(V.intro || '') + '</p></div>' +
+        '<a href="' + esc(V.channelUrl) + '" target="_blank" rel="noopener" class="' + LINK + ' whitespace-nowrap">' + esc(V.linkLabel || 'Watch on YouTube') + ' →</a></div>';
+    }, { compact: true });
+    else if (feat || latest.length) addSection('videos', 'Videos', function (n) {
+      var f = feat ? '<a href="' + yt(feat.id) + '" target="_blank" rel="noopener" class="group ' + CARD + ' overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">' +
+        '<div class="relative lg:col-span-7 aspect-video bg-surface-container border-b lg:border-b-0 lg:border-r border-outline-variant overflow-hidden">' + thumb(feat.id, feat.title) + '</div>' +
+        '<div class="lg:col-span-5 p-gutter-xl flex flex-col justify-between gap-gutter-lg"><div class="flex flex-col gap-gutter-md">' +
+        '<span class="font-mono text-label-sm text-on-surface-variant tabular-nums">' + (feat.tag ? '<span class="text-brass-ink">' + esc(feat.tag) + '</span>' : '') + (feat.duration ? (feat.tag ? ' · ' : '') + esc(feat.duration) : '') + '</span>' +
+        '<h3 class="font-headline text-headline-md text-on-surface text-balance">' + esc(feat.title) + '</h3>' +
+        (feat.text ? '<p class="font-body text-body-md text-on-surface-variant text-pretty">' + esc(feat.text) + '</p>' : '') +
+        '</div><span class="' + LINK + '">Watch on YouTube →</span></div></a>' : '';
+      var l = latest.length ? '<div class="flex flex-col gap-gutter-md">' + (V.latestLabel ? '<span class="font-mono text-label-sm text-on-surface-variant">' + esc(V.latestLabel) + '</span>' : '') +
+        '<div class="grid grid-cols-1 ' + (latest.length === 4 ? 'md:grid-cols-2 lg:grid-cols-4' : cols(latest.length)) + ' gap-gutter-lg items-stretch">' +
+        latest.map(function (v) {
+          return '<a href="' + yt(v.id) + '" target="_blank" rel="noopener" class="group h-full ' + CARD + ' overflow-hidden flex flex-col">' +
+            '<div class="relative aspect-video w-full bg-surface-container border-b border-outline-variant overflow-hidden">' + thumb(v.id, v.title) +
+            (v.duration ? '<span class="absolute bottom-gutter-sm right-gutter-sm px-gutter-xs py-gutter-xs rounded-sm bg-black/80 text-white font-mono text-label-sm tabular-nums">' + esc(v.duration) + '</span>' : '') +
+            '</div><div class="p-gutter-lg"><h3 class="font-title text-title-md text-on-surface line-clamp-2 text-balance">' + esc(v.title) + '</h3></div></a>';
+        }).join('') + '</div></div>' : '';
+      var proc = (V.process || []);
+      var foot = '<div class="pt-gutter-md border-t border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">' +
+        '<div class="flex flex-wrap items-center gap-gutter-sm font-mono text-label-sm">' +
+        proc.map(function (p, i) { return '<span class="text-on-surface">' + esc(p) + '</span>' + (i < proc.length - 1 ? '<span class="text-accent" aria-hidden="true">→</span>' : ''); }).join('') + '</div>' +
+        (V.channelUrl ? '<a href="' + esc(V.channelUrl) + '" target="_blank" rel="noopener" class="' + LINK + '">See all videos on YouTube →</a>' : '') + '</div>';
+      return header(n, 'Videos', V.intro) + f + l + foot;
+    });
+
+    // ---------- RESEARCH ----------
+    var rs = visible(S.research);
+    if (rs.length) addSection('research', 'Research', function (n) {
+      return header(n, 'Research') + rs.map(function (r) {
+        return '<article class="' + CARD + ' pt-gutter-lg flex flex-col gap-gutter-md">' +
+          (r.status ? '<span class="inline-flex items-center self-start px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-brass/40 font-mono text-label-sm text-brass-ink">' + esc(r.status) + '</span>' : '') +
+          '<h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">' + esc(r.title) + '</h3>' +
+          '<p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">' + esc(r.text) + '</p>' +
+          '<div class="pt-gutter-sm border-t border-outline-variant font-mono text-label-sm text-on-surface-variant flex flex-wrap items-center justify-between gap-gutter-sm"><span>' + esc(r.tags) + '</span>' +
+          (r.link ? '<a href="' + esc(r.link) + '" target="_blank" rel="noopener" class="' + LINK + '">Read →</a>' : '') + '</div></article>';
+      }).join('');
+    });
+
+    // ---------- PROJECTS ----------
+    var pj = visible(S.projects);
+    if (pj.length) addSection('projects', 'Projects', function (n) {
+      return header(n, 'Projects') + '<div class="grid grid-cols-1 ' + cols(pj.length) + ' gap-gutter-lg items-stretch">' +
+        pj.map(function (p) {
+          return '<article class="h-full ' + CARD + ' pt-gutter-lg flex flex-col justify-between gap-gutter-lg"><div class="flex flex-col gap-gutter-sm">' +
+            '<h3 class="font-title text-title-lg text-on-surface text-balance">' + esc(p.title) + '</h3>' +
+            (p.badge ? '<span class="italic text-label-lg text-brass-ink">' + esc(p.badge) + '</span>' : '') +
+            '<p class="font-body text-body-md text-on-surface-variant text-pretty">' + esc(p.text) + '</p></div>' +
+            '<footer class="pt-gutter-md border-t border-outline-variant font-mono text-label-sm text-on-surface-variant flex flex-wrap items-center justify-between gap-gutter-sm">' +
+            '<span>' + esc(p.tags) + '</span>' +
+            (p.status ? '<span class="text-brass-ink">' + esc(p.status) + '</span>' : '') +
+            (p.link ? '<a href="' + esc(p.link) + '"' + (/^https?:/.test(p.link) ? ' target="_blank" rel="noopener"' : '') + ' class="' + LINK + '">' + esc(p.linkLabel || 'View') + ' →</a>' : '') +
+            '</footer></article>';
+        }).join('') + '</div>';
+    });
+
+    // ---------- ABOUT ----------
+    if (S.about) addSection('about', 'About', function (n) {
+      return header(n, 'About') + '<p class="font-body text-[20px] leading-[30px] md:text-[24px] md:leading-[36px] text-on-surface max-w-3xl text-pretty">' + esc(S.about) + '</p>';
+    });
+
+    // ---------- CONTACT ----------
+    var C = S.contact || {};
+    if (C.email || C.linkedin || C.youtube) addSection('contact', 'Contact', function (n) {
+      return '<div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-xl"><div class="flex flex-col gap-gutter-sm max-w-xl">' + label(n, 'Contact') +
+        '<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">' + esc(C.headline) + '</h2>' +
+        (C.text ? '<p class="font-body text-body-lg text-on-surface-variant">' + esc(C.text) + '</p>' : '') + '</div>' +
+        '<div class="flex flex-wrap items-center gap-gutter-md">' +
+        (C.email ? '<a href="mailto:' + esc(C.email) + '" class="' + BTN1 + '">Email</a>' : '') +
+        (C.linkedin ? '<a href="' + esc(C.linkedin) + '" target="_blank" rel="noopener" class="' + BTN2 + '">LinkedIn</a>' : '') +
+        (C.youtube ? '<a href="' + esc(C.youtube) + '" target="_blank" rel="noopener" class="' + BTN2 + '">YouTube</a>' : '') +
+        (C.cv ? '<a href="' + esc(C.cv) + '" class="' + BTN2 + '">CV</a>' : '') +
+        '</div></div>';
+    });
+
+    // ---------- assemble ----------
+    if (S.sectionOrder && S.sectionOrder.length) {
+      sections.sort(function (x, y) {
+        var ix = S.sectionOrder.indexOf(x.id), iy = S.sectionOrder.indexOf(y.id);
+        return (ix < 0 ? 99 : ix) - (iy < 0 ? 99 : iy);
+      });
+    }
+    document.title = S.tabTitle || S.name || '';
+    document.getElementById('site-name').textContent = S.name || '';
+    var body = hero + credHtml;
+    var num = 0;
+    sections.forEach(function (sec, i) {
+      var c = sec.opts.compact;
+      var n = c ? '' : String(++num).padStart(2, '0');
+      var last = i === sections.length - 1;
+      body += '<section id="' + sec.id + '" class="' + (c ? 'py-gutter-xl' : 'py-section') + ' ' + (last ? '' : 'border-b-[3px] border-accent ') + 'flex flex-col gap-gutter-xl">' + sec.build(n) + '</section>';
+    });
+    document.getElementById('main').innerHTML = body;
+    if (sections.length && document.getElementById('hero-primary')) document.getElementById('hero-primary').setAttribute('href', '#' + sections[0].id);
+
+    var F = S.footer || {};
+    document.getElementById('footer-left').textContent = F.left || '';
+    document.getElementById('footer-right').textContent = F.disclaimer || '';
+
+    // ---------- nav + active highlight ----------
+    var NAV_ON = 'py-gutter-xs border-b-2 border-accent font-body text-label-lg text-on-surface transition-colors duration-state-change';
+    var NAV_OFF = 'py-gutter-xs border-b-2 border-transparent font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+    document.getElementById('nav').innerHTML = sections.filter(function (sec) { return !sec.opts.compact; }).map(function (sec) {
+      return '<a href="#' + sec.id + '" data-nav-link class="' + NAV_OFF + '">' + esc(sec.title) + '</a>';
+    }).join('') + ((S.contact || {}).cv ? '<a href="' + esc(S.contact.cv) + '" class="py-gutter-xs border-b-2 border-transparent font-body text-label-lg text-accent hover:underline">CV</a>' : '');
+    var MNAV = 'py-3 border-b border-outline-variant last:border-b-0 font-body text-body-lg text-on-surface';
+    document.getElementById('mnav-links').innerHTML = sections.filter(function (sec) { return !sec.opts.compact; }).map(function (sec) {
+      return '<a href="#' + sec.id + '" class="' + MNAV + '">' + esc(sec.title) + '</a>';
+    }).join('') + ((S.contact || {}).cv ? '<a href="' + esc(S.contact.cv) + '" class="' + MNAV + ' text-accent">CV</a>' : '');
+    var mbtn = document.getElementById('menu-btn'), mnav = document.getElementById('mnav'), micon = document.getElementById('menu-icon');
+    function setMenu(open) {
+      mnav.hidden = !open;
+      mbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      mbtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      micon.setAttribute('d', open ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16');
+    }
+    mbtn.addEventListener('click', function () { setMenu(mnav.hidden); });
+    mnav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    var links = document.querySelectorAll('[data-nav-link]');
+    function setActive(id) { links.forEach(function (a) { a.className = a.getAttribute('href') === '#' + id ? NAV_ON : NAV_OFF; }); }
+    if ('IntersectionObserver' in window) {
+      var obs = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); }); },
+        { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
+      sections.forEach(function (sec) { var el = document.getElementById(sec.id); if (el) obs.observe(el); });
+    }
+  })();
+  </script>
+</body></html>

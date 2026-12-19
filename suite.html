@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scenario Review Platform</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1E3A5F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#152B47',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#F6F6F4',
+        'on-secondary': '#111111',
+        'surface': '#FFFFFF',
+        'surface-dim': '#F6F6F4',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAFAF8',
+        'surface-container': '#F1F1EE',
+        'surface-container-high': '#E8E8E4',
+        'on-surface': '#111111',
+        'on-surface-variant': '#5F5F5F',
+        'outline': '#8A8A8A',
+        'outline-variant': '#E2E2E2',
+        'accent': '#1E3A5F',
+        'brass': '#A67C38',
+        'brass-ink': '#8C6529',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '40px',
+      },
+      fontFamily: {
+        'display': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'headline': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'title': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'body': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'label': ['"Source Serif 4"', 'Georgia', 'serif'],
+        'mono': ['"Source Serif 4"', 'Georgia', 'serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0', fontWeight: '400' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <!--
+    DESIGN FILE for the case-study page: you don't need to edit it.
+    All text lives in suite-content.js.
+  -->
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="index.html" class="font-headline text-[26px] leading-[32px] md:text-headline-md whitespace-nowrap text-on-surface">Sayan Samanta</a>
+        <a href="index.html#projects" class="md:hidden font-body text-label-lg text-accent whitespace-nowrap">← All projects</a>
+        <nav class="hidden md:flex flex-wrap items-center gap-gutter-lg font-body text-label-lg">
+          <a href="#flow" class="text-on-surface-variant hover:text-on-surface">Flow</a>
+          <a href="#stages" class="text-on-surface-variant hover:text-on-surface">Stages</a>
+          <a href="#view" class="text-on-surface-variant hover:text-on-surface">One view</a>
+          <a href="index.html#projects" class="text-accent hover:underline">← All projects</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="flex-1 max-w-6xl w-full mx-auto px-gutter-lg md:px-page-margin flex flex-col"></main>
+    <footer class="border-t border-outline-variant bg-surface">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span id="footer-left" class="font-mono text-label-sm text-on-surface-variant"></span>
+        <span id="footer-right" class="font-body text-label-sm text-on-surface-variant"></span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="suite-content.js"></script>
+  <script>
+  (function () {
+    var S = window.SUITE;
+    var main = document.getElementById('main');
+    if (!S) {
+      main.innerHTML = '<p class="py-section font-mono text-label-lg">suite-content.js has an error (often a missing comma or quote). Undo your last change and save again.</p>';
+      return;
+    }
+    function esc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    function vis(list) { return (list || []).filter(function (x) { return x && x.show !== false; }); }
+    var CARD = 'bg-surface-container-low border border-outline-variant rounded';
+    var LABEL = 'font-mono text-label-sm text-on-surface-variant';
+    var num = 0;
+    function head(word, id, intro) {
+      num++;
+      var n = String(num).padStart(2, '0');
+      var h = '<div class="flex flex-col gap-gutter-xs"><h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">' + esc(word) + '</h2></div>';
+      if (!intro) return h;
+      return '<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end"><div class="lg:col-span-5">' + h +
+        '</div><p class="lg:col-span-7 font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">' + esc(intro) + '</p></div>';
+    }
+    function section(id, inner, last) {
+      return '<section id="' + id + '" class="py-section ' + (last ? '' : 'border-b-[3px] border-accent ') + 'flex flex-col gap-gutter-xl scroll-mt-24">' + inner + '</section>';
+    }
+    var stages = vis(S.stages);
+    var out = '';
+
+    // ---------- HERO ----------
+    var H = S.hero || {};
+    out += '<section class="pt-gutter-xl pb-12 lg:py-section border-b-[3px] border-accent flex flex-col gap-gutter-lg">' +
+      '<span class="' + LABEL + '">' + esc(H.eyebrow) + '</span>' +
+      '<h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">' + esc(H.title) + '</h1>' +
+      '<p class="font-headline text-headline-md text-accent">' + esc(H.tagline) + '</p>' +
+      '<p class="font-body text-body-lg text-on-surface-variant max-w-3xl text-pretty">' + esc(H.summary) + '</p>' +
+      '<div class="flex flex-wrap gap-gutter-xl pt-gutter-md">' + (H.facts || []).map(function (f) {
+        return '<div class="flex items-baseline gap-gutter-sm"><span class="font-headline text-headline-lg text-brass">' + esc(f.value) +
+          '</span><span class="font-mono text-label-sm text-on-surface-variant">' + esc(f.label) + '</span></div>';
+      }).join('') + '</div></section>';
+
+    // ---------- PROBLEM ----------
+    if (S.problem) out += section('problem', head(S.problem.title) +
+      '<p class="font-headline text-title-lg md:text-headline-md text-on-surface max-w-4xl text-pretty">' + esc(S.problem.text) + '</p>');
+
+    // ---------- FLOW ----------
+    var inputs = vis(S.inputs);
+    var flow = '<div class="flex flex-col items-stretch gap-gutter-sm">';
+    flow += '<div class="border border-dashed border-outline rounded-lg p-gutter-lg flex flex-col gap-gutter-md">' +
+      '<span class="' + LABEL + '">' + esc(S.inputsTitle) + '</span>' +
+      '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">' + inputs.map(function (i) {
+        return '<div class="' + CARD + ' p-gutter-md flex flex-col gap-gutter-xs"><span class="font-title text-title-md text-on-surface">' + esc(i.name) +
+          '</span><span class="font-body text-label-lg text-on-surface-variant">' + esc(i.text) + '</span></div>';
+      }).join('') + '</div></div>';
+    flow += '<div class="flex justify-center text-accent font-mono text-title-lg" aria-hidden="true">↓</div>';
+    flow += '<div id="platform" class="relative bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg lg:p-gutter-xl lg:pl-16">' +
+      '<span class="' + LABEL + ' block mb-gutter-lg">One platform, one variable at a time</span>' +
+      '<div id="rep-link" class="hidden lg:block absolute left-7 border-l-2 border-dashed border-accent/50" aria-hidden="true"></div>' +
+      '<div class="flex flex-col gap-gutter-xs">';
+    stages.forEach(function (st, i) {
+      var isChallenge = st.id === 'challenge';
+      if (i > 0) {
+        flow += '<div class="flex items-center gap-gutter-md lg:pr-[calc(33.333%+16px)]"><div class="flex-1 flex justify-center items-center gap-gutter-sm font-mono text-label-sm text-accent py-gutter-xs" aria-hidden="true"><span class="text-title-lg">↓</span>' +
+          (isChallenge && S.challengeGate ? '<span class="text-on-surface-variant normal-case">' + esc(S.challengeGate) + '</span>' : '') + '</div></div>';
+      }
+      flow += '<div class="flex flex-col lg:flex-row lg:items-center gap-gutter-md">' +
+        '<a href="#stage-' + esc(st.id) + '" data-stage="' + esc(st.id) + '" class="group lg:basis-2/3 flex items-center justify-between gap-gutter-md rounded border px-gutter-lg py-gutter-md transition-colors duration-state-change ' +
+        (isChallenge ? 'bg-accent text-white border-accent hover:bg-primary-container' : 'bg-surface border-outline-variant hover:border-accent') + '">' +
+        '<span class="flex flex-col"><span class="font-title text-title-lg">' + esc(st.name) + '</span><span class="font-body text-label-lg ' + (isChallenge ? 'text-white/80' : 'text-on-surface-variant') + '">' + esc(st.short) + '</span></span>' +
+        '<span class="font-mono text-label-sm ' + (isChallenge ? 'text-white/80' : 'text-accent') + '">' + String(i + 1).padStart(2, '0') + ' →</span></a>';
+      if (st.fallback) {
+        flow += '<div class="lg:basis-1/3 flex items-center gap-gutter-sm"><span class="hidden lg:inline font-mono text-accent" aria-hidden="true">→</span>' +
+          '<div class="flex-1 border border-dashed border-outline rounded px-gutter-md py-gutter-sm"><div class="font-title text-title-md text-on-surface">' + esc(st.fallback.name) +
+          '</div><div class="font-body text-label-lg text-on-surface-variant">' + esc(st.fallback.text) + '</div></div></div>';
+      } else {
+        flow += '<div class="hidden lg:block lg:basis-1/3"></div>';
+      }
+      flow += '</div>';
+    });
+    flow += '</div>';
+    if (S.replicationLink) flow += '<p class="hidden lg:flex items-center gap-gutter-sm mt-gutter-lg font-mono text-label-sm text-on-surface-variant"><span class="inline-block w-8 border-t-2 border-dashed border-accent/50"></span>' + esc(S.replicationLink) + '</p>';
+    flow += '</div></div>';
+    out += section('flow', head(S.flowTitle || 'The review flow', 'flow', S.flowIntro) + flow);
+
+    // ---------- STAGES ----------
+    out += section('stages', head('The five stages') + '<div class="flex flex-col gap-gutter-lg">' + stages.map(function (st, i) {
+      return '<article id="stage-' + esc(st.id) + '" class="border-t border-outline-variant pt-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg scroll-mt-24">' +
+        '<div class="lg:col-span-4 flex flex-col gap-gutter-sm"><span class="italic text-label-lg text-accent">Stage ' + (i + 1) + '</span>' +
+        '<h3 class="font-headline text-headline-md text-on-surface">' + esc(st.name) + '</h3>' +
+        '<p class="font-body text-body-lg text-on-surface text-pretty">' + esc(st.question) + '</p></div>' +
+        '<div class="lg:col-span-8 flex flex-col gap-gutter-md"><div><span class="' + LABEL + '">What the platform does</span>' +
+        '<ul class="mt-gutter-sm flex flex-col gap-gutter-sm">' + (st.does || []).map(function (d) {
+          return '<li class="flex gap-gutter-sm font-body text-body-md text-on-surface-variant"><span class="text-accent shrink-0" aria-hidden="true">—</span><span class="text-pretty">' + esc(d) + '</span></li>';
+        }).join('') + '</ul></div>' +
+        '<div class="pt-gutter-md border-t border-outline-variant flex flex-col sm:flex-row gap-gutter-sm"><span class="' + LABEL + ' shrink-0 sm:w-32">Why it matters</span><span class="font-body text-body-md text-on-surface text-pretty">' + esc(st.why) + '</span></div>' +
+        '</div></article>';
+    }).join('') + '</div>');
+
+    // ---------- WHY REPLICATION ----------
+    if (S.replication) out += section('replication', '<div class="border-l-4 border-accent pl-gutter-xl py-gutter-sm flex flex-col gap-gutter-md max-w-4xl">' +
+      '<span class="' + LABEL + ' text-accent">' + esc(S.replication.title) + '</span>' +
+      '<p class="font-headline text-title-lg md:text-headline-md text-on-surface text-pretty">' + esc(S.replication.text) + '</p></div>');
+
+    // ---------- MOCK-UP ----------
+    var M = S.mockup || {};
+    out += section('view', head(M.title || 'One variable, one view', 'view', M.text) +
+      '<div class="' + CARD + ' overflow-hidden">' +
+      '<div class="flex flex-wrap items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-outline-variant bg-surface">' +
+      '<span class="font-title text-title-md text-on-surface">' + esc(M.variable) + ' <span class="font-mono text-label-sm text-on-surface-variant">· severely adverse</span></span>' +
+      '<div class="flex flex-wrap gap-gutter-xs">' + stages.map(function (st) {
+        return '<span class="px-gutter-sm py-gutter-xs rounded-sm border border-outline-variant font-mono text-label-sm text-on-surface-variant">' + esc(st.name) + '</span>';
+      }).join('') + '</div></div>' +
+      '<div class="grid grid-cols-1 lg:grid-cols-3">' +
+      '<div class="lg:col-span-2 p-gutter-lg border-b lg:border-b-0 lg:border-r border-outline-variant"><div id="mock-chart"></div>' +
+      '<div class="flex flex-wrap gap-x-gutter-lg gap-y-gutter-xs mt-gutter-sm font-mono text-label-sm text-on-surface-variant">' +
+      '<span class="flex items-center gap-gutter-xs"><span class="inline-block w-5 border-t-2 border-on-surface"></span>History</span>' +
+      '<span class="flex items-center gap-gutter-xs"><span class="inline-block w-5 border-t-2 border-accent"></span>Production</span>' +
+      '<span class="flex items-center gap-gutter-xs"><span class="inline-block w-2 h-2 rounded-full bg-accent"></span>Replicated</span>' +
+      '<span class="flex items-center gap-gutter-xs"><span class="inline-block w-5 border-t-2 border-dashed border-outline"></span>Before adjustment</span>' +
+      '<span class="flex items-center gap-gutter-xs"><span class="inline-block w-5 border-t-2" style="border-color:#A67C38"></span>Challenger</span></div></div>' +
+      '<div id="mock-side" class="flex flex-col divide-y divide-outline-variant"></div></div>' +
+      '<div class="px-gutter-lg py-gutter-sm border-t border-outline-variant bg-surface font-mono text-label-sm text-on-surface-variant">' + esc(M.label) + '</div></div>');
+
+    // ---------- DEMONSTRATES ----------
+    var D = S.demonstrates;
+    if (D) out += section('demonstrates', head(D.title) + '<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">' + (D.columns || []).map(function (c) {
+      return '<div class="border-t border-outline-variant pt-gutter-lg flex flex-col gap-gutter-md"><h3 class="font-title text-title-lg text-on-surface">' + esc(c.heading) + '</h3><ul class="flex flex-col gap-gutter-sm">' +
+        (c.points || []).map(function (p) { return '<li class="flex gap-gutter-sm font-body text-body-md text-on-surface-variant"><span class="text-accent shrink-0" aria-hidden="true">→</span><span class="text-pretty">' + esc(p) + '</span></li>'; }).join('') +
+        '</ul></div>';
+    }).join('') + '</div>' +
+      (S.builtWith ? '<p class="font-mono text-label-sm text-on-surface-variant"><span class="text-on-surface font-semibold">Built with:</span> ' + esc(S.builtWith) + '</p>' : '') +
+      '<a href="index.html#projects" class="self-start font-mono text-mono-md text-accent hover:underline">← Back to all projects</a>', true);
+
+    main.innerHTML = out;
+    document.title = S.tabTitle || '';
+    var F = S.footer || {};
+    document.getElementById('footer-left').textContent = F.left || '';
+    document.getElementById('footer-right').textContent = F.disclaimer || '';
+
+    // ---------- dashed replication -> challenge line ----------
+    function placeLink() {
+      var line = document.getElementById('rep-link'), box = document.getElementById('platform');
+      var a = document.querySelector('[data-stage="replication"]'), b = document.querySelector('[data-stage="challenge"]');
+      if (!line || !box || !a || !b) return;
+      var r = box.getBoundingClientRect(), ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+      line.style.top = (ra.top + ra.height / 2 - r.top) + 'px';
+      line.style.height = (rb.top + rb.height / 2 - (ra.top + ra.height / 2)) + 'px';
+    }
+    placeLink(); window.addEventListener('resize', placeLink); setTimeout(placeLink, 300);
+
+    // ---------- synthetic mock-up data (illustrative only) ----------
+    var seed = 7; function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646 - 0.5; }
+    var hist = [], v = 100;
+    for (var i = 0; i < 40; i++) { v += 0.45 + 1.6 * rnd() + (i > 30 && i < 34 ? -2.2 : 0); hist.push(v); }
+    var last = hist[hist.length - 1], prod = [], pre = [], chal = [];
+    for (var k = 1; k <= 13; k++) {
+      var shock = -9 * Math.sin(Math.min(k, 8) / 8 * Math.PI / 2) + (k > 6 ? (k - 6) * 0.9 : 0);
+      prod.push(last + shock);
+      pre.push(last + shock * 0.78);
+      chal.push(last + shock * 1.32 + (k > 7 ? (k - 7) * 0.35 : 0));
+    }
+    var W = 640, Hh = 260, pl = 36, pr = 12, pt = 12, pb = 26, n = 53;
+    var all = hist.concat(prod, pre, chal), lo = Math.min.apply(null, all) - 2, hi = Math.max.apply(null, all) + 2;
+    function X(i) { return pl + i / (n - 1) * (W - pl - pr); }
+    function Y(y) { return pt + (hi - y) / (hi - lo) * (Hh - pt - pb); }
+    function line(arr, off, attrs) { return '<polyline fill="none" ' + attrs + ' points="' + arr.map(function (y, i) { return X(i + off).toFixed(1) + ',' + Y(y).toFixed(1); }).join(' ') + '"/>'; }
+    var jo = X(39);
+    var svg = '<svg viewBox="0 0 ' + W + ' ' + Hh + '" class="w-full h-auto" role="img" aria-label="Illustrative projection paths on synthetic data">' +
+      '<rect x="' + jo + '" y="' + pt + '" width="' + (W - pr - jo) + '" height="' + (Hh - pt - pb) + '" fill="#1E3A5F" opacity="0.04"/>' +
+      [0, 0.25, 0.5, 0.75, 1].map(function (f) { var y = pt + f * (Hh - pt - pb); return '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + y + '" y2="' + y + '" stroke="#E2E2E2" stroke-width="1"/>'; }).join('') +
+      '<line x1="' + jo + '" x2="' + jo + '" y1="' + pt + '" y2="' + (Hh - pb) + '" stroke="#8A8A8A" stroke-dasharray="3 3"/>' +
+      '<text x="' + (jo + 6) + '" y="' + (pt + 12) + '" font-family="Source Serif 4, Georgia, serif" font-size="11" fill="#5F5F5F">jump-off</text>' +
+      line(hist, 0, 'stroke="#111111" stroke-width="1.6"') +
+      line([last].concat(pre), 39, 'stroke="#8A8A8A" stroke-width="1.4" stroke-dasharray="5 4"') +
+      line([last].concat(chal), 39, 'stroke="#A67C38" stroke-width="1.8"') +
+      line([last].concat(prod), 39, 'stroke="#1E3A5F" stroke-width="2.2"') +
+      prod.map(function (y, i) { return '<circle cx="' + X(40 + i).toFixed(1) + '" cy="' + Y(y).toFixed(1) + '" r="2.6" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.4"/>'; }).join('') +
+      '<text x="' + pl + '" y="' + (Hh - 6) + '" font-family="Source Serif 4, Georgia, serif" font-size="11" fill="#5F5F5F">History</text>' +
+      '<text x="' + (W - pr) + '" y="' + (Hh - 6) + '" text-anchor="end" font-family="Source Serif 4, Georgia, serif" font-size="11" fill="#5F5F5F">Projection horizon</text>' +
+      '</svg>';
+    document.getElementById('mock-chart').innerHTML = svg;
+
+    function tile(title, rows) {
+      return '<div class="p-gutter-lg flex flex-col gap-gutter-sm"><span class="' + LABEL + '">' + esc(title) + '</span>' + rows + '</div>';
+    }
+    function kv(k, v2, cls) { return '<div class="flex justify-between gap-gutter-md font-body text-label-lg"><span class="text-on-surface-variant">' + esc(k) + '</span><span class="font-mono ' + (cls || 'text-on-surface') + '">' + esc(v2) + '</span></div>'; }
+    var tests = [['Durbin-Watson', 'pass'], ['Breusch-Godfrey', 'pass'], ['Ljung-Box', 'pass'], ['Breusch-Pagan', 'pass'], ['ARCH', 'flag'], ['Jarque-Bera', 'pass'], ['ADF', 'pass'], ['CUSUM', 'pass'], ['VIF', 'pass'], ['Condition no.', 'flag']];
+    var side = tile('Replication', kv('Paths matched', '13 / 13') + kv('Max abs. difference', '0.0000')) +
+      tile('Diagnostics', '<div class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs">' + tests.map(function (t) {
+        return '<div class="flex justify-between gap-gutter-sm font-body text-label-sm"><span class="text-on-surface-variant">' + esc(t[0]) + '</span><span class="font-mono ' + (t[1] === 'pass' ? 'text-accent' : 'text-brass-ink') + '">' + t[1] + '</span></div>';
+      }).join('') + '</div>') +
+      tile('Adjustment', kv('Type', 'Direct overlay') + kv('Size at trough', '−2.0')) +
+      tile('Challenger', kv('Production method', 'Regression') + kv('Challenger method', 'Vol. scaling', 'text-brass-ink'));
+    document.getElementById('mock-side').innerHTML = side;
+  })();
+  </script>
+</body></html>
