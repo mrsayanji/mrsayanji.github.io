@@ -31,7 +31,7 @@ window.SUITE = {
   },
 
   // ---------------------------------------------------------- INPUTS
-  inputsTitle: "Four standard inputs",
+  inputsTitle: "Built on publicly available data",
   inputs: [
     { name: "Historical paths",    text: "Observed history for every variable" },
     { name: "Core projections",    text: "Projections of the core scenario variables" },
