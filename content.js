@@ -27,7 +27,7 @@ window.SITE = {
   hero: {
     eyebrow: "",
     headline: "I stress-test the models banks rely on when the economy breaks.",
-    subline: "Quantitative analyst in Model Risk at Morgan Stanley, working on macroeconomic stress scenarios, model testing and review and challenge for CCAR and PPNR.",
+    subline: "Quantitative analyst in Model Risk at Morgan Stanley, working on macroeconomic stress scenarios, model testing, and review and challenge for CCAR and PPNR.",
     portrait: "portrait-cutout.webp",          // set to "" to remove the photo
     primaryButton: "View my work",
     secondaryButton: "Get in touch",
@@ -52,7 +52,7 @@ window.SITE = {
         dates: "MAR 2025 – PRESENT",
         title: "Model Risk & Scenario Analysis",
         org: "Morgan Stanley",          // employer name; leave "" to hide it
-        text: "Macroeconomic scenario design, model testing, and review and challenge of the models behind regulatory stress testing, plus OCC exam support. Built integrated platforms that automates model testing and monitoring.",
+        text: "Macroeconomic scenario design, model testing, and review and challenge of the models behind regulatory stress testing, plus OCC exam support. Built integrated platforms that automate model testing and monitoring.",
         stats: [                        // big numbers; use [] for none
           { value: "25+",         label: "model use cases" },
           { value: "2,000 hours", label: "saved a year" },
@@ -83,7 +83,7 @@ window.SITE = {
     },
 
     timeline: [                         // use [] to hide the timeline
-      { label: "Masters in Statistics",    year: "2021" },
+      { label: "Master's in Statistics",    year: "2021" },
       { label: "PwC Acceleration Centers", year: "2023" },
       { label: "Morgan Stanley",           year: "2025" },
     ],
