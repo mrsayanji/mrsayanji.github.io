@@ -99,13 +99,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <style>
     [hidden] { display: none !important; }
-    /* hero photo: subtle fade-in, once */
-    @keyframes heroShape { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes heroPerson { from { opacity: 0; transform: translate(-61%, 12px); } to { opacity: 1; transform: translate(-61%, 0); } }
-    .hero-shape { animation: heroShape .6s ease-out both; }
-    .hero-person { transform: translate(-61%, 0); animation: heroPerson .7s ease-out .1s both; transition: transform .4s ease; }
-    .hero-wrap:hover .hero-person { transform: translate(-61%, -3px); }
-    @media (prefers-reduced-motion: reduce) { .hero-shape, .hero-person { animation: none; } }
+    /* hero photo: plays once the photo has loaded (JS adds .is-in, then .done) */
+    .hero-shape { opacity: 0; transition: opacity .4s ease-out; }
+    .hero-person { opacity: 0; transform: translate3d(-61%, 8px, 0); will-change: transform, opacity; backface-visibility: hidden;
+      transition: opacity .5s ease-out .25s, transform .5s cubic-bezier(.2,.7,.2,1) .25s; }
+    .hero-wrap.is-in .hero-shape { opacity: 1; }
+    .hero-wrap.is-in .hero-person { opacity: 1; transform: translate3d(-61%, 0, 0); }
+    .hero-wrap.done .hero-person { transition: transform .3s ease; }
+    .hero-wrap.done:hover .hero-person { transform: translate3d(-61%, -3px, 0); }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-shape, .hero-person { transition: none !important; opacity: 1 !important; }
+      .hero-person { transform: translate3d(-61%, 0, 0) !important; }
+    }
   </style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased">
@@ -347,6 +352,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       body += '<section id="' + sec.id + '" class="' + (c ? 'py-gutter-xl' : 'py-section') + ' ' + (last ? '' : 'border-b-[3px] border-accent ') + 'flex flex-col gap-gutter-xl">' + sec.build(n) + '</section>';
     });
     document.getElementById('main').innerHTML = body;
+    // hero photo: start the entrance only once the image is decoded
+    Array.prototype.forEach.call(document.querySelectorAll('.hero-wrap'), function (wrap) {
+      var img = wrap.querySelector('.hero-person');
+      var started = false;
+      function go() {
+        if (started) return; started = true;
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          wrap.classList.add('is-in');
+          setTimeout(function () { wrap.classList.add('done'); }, 800);
+        }); });
+      }
+      if (!img) return go();
+      if (img.decode) img.decode().then(go, go);
+      else if (img.complete) go();
+      else { img.addEventListener('load', go); img.addEventListener('error', go); }
+      setTimeout(go, 4000);
+    });
     if (sections.length && document.getElementById('hero-primary')) document.getElementById('hero-primary').setAttribute('href', '#' + sections[0].id);
 
     var F = S.footer || {};
